@@ -61,7 +61,6 @@ AIvance는 CodeIgniter 4 백엔드에 실무형 AI 자동화를 결합한 소프
 | [AITessera](https://github.com/aivance-kr/AITessera) | 안전하고 신뢰할 수 있는 토큰 인증 서비스 (순수 PHP 기반 JWT 인증·인가 API) |
 | [AIPicto](https://github.com/aivance-kr/AIPicto) | 그림책 구독·열람 플랫폼 |
 | [AILign](https://github.com/aivance-kr/AILign) | 원자재부터 도면까지, AI가 오차 없이 완성하는 스마트 목공·CNC 견적 솔루션 |
-| [AIFid](https://github.com/aivance-kr/AIFid) | 가장 빠른 해결로 비즈니스의 확신을 만드는 문제 해결 서비스 |
 
 ## 기타 저장소
 
